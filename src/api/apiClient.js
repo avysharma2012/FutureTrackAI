@@ -71,7 +71,7 @@ async function me() {
 
 async function logout(redirectUrl) {
   await supabase.auth.signOut();
-  window.location.href = redirectUrl || '/';
+  window.location.href = redirectUrl || import.meta.env.BASE_URL;
 }
 
 async function invoke(name, body = {}) {
